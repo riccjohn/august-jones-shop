@@ -201,6 +201,26 @@ const rawEvents: AugustJonesEvent[] = [
     ],
     mapsUrl: "https://maps.app.goo.gl/RZ2wySz5evhFLQLe8",
   },
+  {
+    id: "middleton-hills-christmas-market-2026",
+    marketName: "Middleton Hills Christmas Market",
+    eventWebsiteUrl:
+      "https://visitmiddleton.com/event/middleton-hills-christmas-market/",
+    venueName: "Miggy's Bakes & Prarie Cafe",
+    address: {
+      street: "3109 Pheasant Branch Rd",
+      city: "Middleton",
+      state: "WI",
+      zip: "53562",
+    },
+    sessions: [
+      {
+        startDate: "2026-12-21T16:00",
+        endDate: "2026-12-21T20:00",
+      },
+    ],
+    mapsUrl: "https://maps.app.goo.gl/5oGPdEFzvukg8t7r8",
+  },
 ];
 
 export const allEvents: AugustJonesEvent[] = rawEvents.map(normalizeEvent);
