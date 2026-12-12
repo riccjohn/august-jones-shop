@@ -13,6 +13,9 @@ export default function nextConfig(phase: string): NextConfig {
     // live dev server's build state. Keep dev on Next's own default instead.
     distDir: phase === PHASE_DEVELOPMENT_SERVER ? ".next" : "out",
     reactCompiler: true,
+    experimental: {
+      agentUpgrade: "security",
+    },
     images: {
       unoptimized: true,
     },
